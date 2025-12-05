@@ -1,0 +1,24 @@
+﻿# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+
+# Data and logs
+*.db
+*.log
+data/
+logs/
+
+# Python packaging
+dist/
+build/
+*.egg-info/

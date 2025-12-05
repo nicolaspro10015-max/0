@@ -1,0 +1,13 @@
+feature,importance
+radiant_kills,1584.6057622752578
+dire_kills,1285.5854526785552
+total_kills,205.28422387089813
+avg_level,123.53030941096222
+kill_rate_per_min,99.32167406077497
+day_of_week,13.828885042625188
+duration,9.611361448449337
+hour_of_day,5.7294843442650745
+duration_minutes,1.585080759075936
+log_duration,0.004360856080893427
+duration_missing_before_fill,0.0
+hero_counts_present,0.0

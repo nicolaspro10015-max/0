@@ -1,0 +1,10 @@
+﻿*** Begin Patch
+*** Update File: main.py
+@@
+-    teams = client.get("teams", use_cache=True) or []
++    # Support both old and new OpenDotaClient.get signatures
++    try:
++        teams = client.get("teams", use_cache=True) or []
++    except TypeError:
++        teams = client.get("teams") or []
+*** End Patch
